@@ -1,0 +1,12 @@
+package:
+  name: "math"
+  dependencies: []
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - effect
+      - prelude
+workspace:
+  packageSet:
+    registry: 77.10.1
